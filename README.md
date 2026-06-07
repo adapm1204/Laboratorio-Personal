@@ -1,2 +1,2 @@
-# Laboratorio-Personal
-Repositorio para documentar prácticas técnicas paso a paso
+# Laboratorio-Personal-Ciberseguridad
+Repositorio creado para documentar prácticas y ejercicios realizados durante mi proceso de aprendizaje en Ciberseguridad
